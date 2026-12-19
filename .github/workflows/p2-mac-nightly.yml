@@ -1,4 +1,5 @@
-# Builds the Pi Mac app (apps/p2-mac) every night from the newest commit on main that passed CI, and publishes it on
+# This fork keeps the Mac build manual to avoid a scheduled macOS runner.
+# Builds the Pi Mac app (apps/p2-mac) from the newest commit on main that passed CI, and publishes it on
 # pkg.earendil.com as the `nightly` channel of the app `pi-mac`: a signed, notarized DMG that carries p2 and Node
 # (apps/p2-mac/scripts/package-app.sh). Installed apps update themselves from the channel's appcast through Sparkle.
 # A night without new commits builds nothing. Never runs for PRs: the job holds the signing keys.
@@ -16,8 +17,6 @@
 name: p2-mac nightly
 
 on:
-  schedule:
-    - cron: "0 3 * * *"
   workflow_dispatch:
     inputs:
       sha:
