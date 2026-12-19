@@ -1,4 +1,4 @@
-> **Fork notice**: This fork publishes a `linux/amd64` image with Pi from npm, **officecli** and **ffmpeg**. Run it with the included `docker-compose.yml`:
+> This fork publishes a `linux/amd64` image with Pi from npm and **OfficeCLI**. Run it with the included `docker-compose.yml`.
 >
 > ```bash
 > docker compose up
